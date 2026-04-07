@@ -1,9 +1,7 @@
-﻿import uuid
-from datetime import datetime
+﻿from datetime import datetime
 
-from app.Models.create_user import CreateUserRequestModel
-from pydantic import BaseModel, Field, field_validator, EmailStr
-from typing import Optional
+from app.models.create_user import CreateUserRequestModel
+from pydantic import Field
 
 
 class UserModel(CreateUserRequestModel):

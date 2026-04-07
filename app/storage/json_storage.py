@@ -1,10 +1,10 @@
 ﻿import json
 import os
 
-from  app.Models.get_user import GetUserResponseModel
+from  app.models.get_user import GetUserResponseModel
 from typing import List, Optional
 from pathlib import Path
-from app.Models.user import UserModel
+from app.models.user import UserModel
 
 
 DATA_DIR = "data"

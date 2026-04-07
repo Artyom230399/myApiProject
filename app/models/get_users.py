@@ -1,4 +1,4 @@
-﻿from app.Models.get_user import GetUserResponseModel
+﻿from app.models.get_user import GetUserResponseModel
 from pydantic import BaseModel, Field
 
 

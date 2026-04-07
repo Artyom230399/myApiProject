@@ -1,4 +1,4 @@
-﻿from app.Models.create_user import CreateUserRequestModel
+﻿from app.models.create_user import CreateUserRequestModel
 from pydantic import create_model
 from typing import Optional
 
