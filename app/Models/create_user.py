@@ -1,15 +1,16 @@
-﻿from pydantic import BaseModel, Field, field_validator, EmailStr
+﻿from pydantic import BaseModel, Field, field_validator
 from typing import Optional
+# from app.Models.user import UserModel
 
 
 class CreateUserRequestModel(BaseModel):
-    """Модель для создания пользователя"""
+    """Модель запроса создания пользователя"""
     name: str = Field(
         ...,
         description="Имя пользователя"
     )
 
-    email: EmailStr = Field(
+    email: str = Field(
         ...,
         description="Email пользователя"
     )

@@ -3,6 +3,7 @@ from pydantic import create_model
 from typing import Optional
 
 
+"""Модель запроса на обновление пользователя"""
 UpdateUserRequestModel = create_model(
     'UpdateUserRequestModel',
     __base__=CreateUserRequestModel,

@@ -1,11 +1,10 @@
-﻿import uuid
-from pydantic import BaseModel
+﻿from pydantic import BaseModel
 from typing import Optional
 
 
 class GetUserResponseModel(BaseModel):
-    """Модель для ответа с данными пользователя"""
-    Guid: uuid.uuid1()
+    """Модель ответа на запрос получения пользователя"""
+    user_id: str
     name: str
     email: str
     age: Optional[int]
